@@ -40,8 +40,7 @@ noinst_SCRIPT = autogen.sh
 DISTCHECK_CONFIGURE_FLAGS = \
 	--with-plugins-install=prefix \
 	--enable-extensions=all \
-	--enable-gui=all \
-	--disable-testsuite
+	--enable-gui=all
 #--enable-cygnal
 
 if CYGNAL
